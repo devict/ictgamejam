@@ -1,11 +1,21 @@
 /* Theming */
 :root {
-  --primary-color: #8CBE9D;
-  --primary-color-hover: #699f7b;
-  --secondary-color: #B68DAB;
-  --secondary-color-hover: #976b8b;
+  --primary-color: #1896F2;
+  --primary-color-hover: #157bc4;
+  --secondary-color: #e0dd31;
+  --secondary-color-hover: #c9c62c;
   --background-color: #FFFFFF;
   --background-color-header: #EDEDED;
+}
+
+@font-face {
+  font-family: "Heavy Heap";
+  src: url(HeavyHeap.otf);
+}
+
+@font-face {
+  font-family: "Luchita Payol";
+  src: url(LuchitaPayol.ttf);
 }
 
 /* Default styling */
@@ -21,10 +31,11 @@ section {
 .btn {
     text-transform: uppercase;
     /*font-family: Montserrat,"Helvetica Neue",Helvetica,Arial,sans-serif;*/    
-    font-family: "Bungee", sans-serif;
-    font-weight: 700;
+    font-family: "Heavy Heap", sans-serif;
+    /*font-weight: 700;*/
     background-color: var(--primary-color);
     border-color: var(--primary-color);
+    text-shadow: 1px 1px black;
 }
 .btn:hover {
     background-color: var(--primary-color-hover);
@@ -62,6 +73,12 @@ section {
     justify-content: space-evenly;
 }
 
+.header-splash {
+    font-family: "Heavy Heap", sans-serif;
+    text-shadow: 1px 1px var(--secondary-color);
+    font-size: large;
+}
+
 .btn-header {
     color: var(--secondary-color);
     background-color: var(--background-color-header);
@@ -69,7 +86,7 @@ section {
     border-style: dashed;
     border-radius: 5%;
     height: 70%;
-    font-family: "Bungee Shade", "Bungee", sans-serif;
+    font-family: "Heavy Heap", sans-serif;
     margin-left: 1rem;
     margin-right: 1rem;
 }
@@ -84,11 +101,12 @@ section {
 
 .nav-link {
     font-size: 2vw;
-    color: var(--secondary-color);
+    color: var(--primary-color);
     font-weight: 1000;
+    font-family: "Luchita Payol";
 }
 .nav-link:hover {
-    color: var(--secondary-color-hover);
+    color: var(--primary-color-hover);
 }
 
 .nav-tabs {
@@ -130,11 +148,15 @@ section {
 }
 
 .section-heading {
-    font-family: "Bungee", sans-serif;
+    font-family: "Heavy Heap", sans-serif;
 }
 
 .section-subheading {
-    font-family: sans-serif;
+    font-family: "Montserrat", sans-serif;
+}
+
+.time-heading {
+    font-family: "Luchita Payol", sans-serif;
 }
 
 #location-map {
